@@ -148,6 +148,21 @@ Use [references/troubleshooting.md](references/troubleshooting.md). Work from
 the visible symptom (Admin card, Connector check row, game server or connector
 log). Fix one thing at a time and re-check.
 
+If the symptom is not in that file and you can read web pages, look it up
+yourself before sending the owner anywhere:
+
+1. Read https://docs.forgeport.net/llms.txt, the list of every docs page with
+   a one-line description, and pick the pages that match the symptom (the
+   family's troubleshooting, configuration and updates pages first).
+2. Read those pages, or search https://docs.forgeport.net/llms-full.txt (the
+   full text of all pages) for the exact error message or setting name.
+3. Apply only what the docs say, tell the owner which page it came from, and
+   re-check.
+
+Only when the docs do not cover it, say so and point the owner to
+contact@forgeport.net with the symptom, the log lines (without the token) and
+what you already tried.
+
 ## Step 7: Hand over
 
 Finish with a short summary for the owner:

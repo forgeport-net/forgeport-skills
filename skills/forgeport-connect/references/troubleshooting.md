@@ -10,9 +10,13 @@ Servers**. L2OFF: the connector output, then SQL Server and extender logs.
 Change one thing at a time, restart, re-check. Never print the token while
 debugging.
 
-If the symptom is not listed here, say so. Send the owner to
-https://docs.forgeport.net/docs or Forgeport support at contact@forgeport.net.
-Do not guess.
+If the symptom is not listed here, say so, then look it up in the live docs
+if you can read web pages: start from https://docs.forgeport.net/llms.txt
+(every page with a description) or search
+https://docs.forgeport.net/llms-full.txt (full text) for the exact error.
+If the docs do not cover it either, send the owner to Forgeport support at
+contact@forgeport.net with the symptom and log lines (never the token). Do not
+guess.
 
 ## L2J
 
