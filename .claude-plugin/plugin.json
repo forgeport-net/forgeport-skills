@@ -1,0 +1,13 @@
+{
+  "name": "forgeport-connect",
+  "version": "1.0.0",
+  "description": "Connect a Lineage 2 server (L2J or L2OFF/PTS) to Forgeport with your AI coding assistant",
+  "author": {
+    "name": "Forgeport",
+    "url": "https://forgeport.net"
+  },
+  "homepage": "https://docs.forgeport.net/docs",
+  "repository": "https://github.com/forgeport-net/forgeport-skills",
+  "license": "MIT",
+  "keywords": ["lineage2", "l2j", "l2off", "forgeport"]
+}

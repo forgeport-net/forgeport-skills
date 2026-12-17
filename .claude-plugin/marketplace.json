@@ -1,0 +1,20 @@
+{
+  "name": "forgeport",
+  "owner": {
+    "name": "Forgeport",
+    "url": "https://forgeport.net"
+  },
+  "description": "Agent skills for connecting game servers to Forgeport",
+  "plugins": [
+    {
+      "name": "forgeport-connect",
+      "source": "./",
+      "description": "Connect a Lineage 2 server (L2J or L2OFF/PTS) to Forgeport with your AI coding assistant",
+      "homepage": "https://docs.forgeport.net/docs",
+      "repository": "https://github.com/forgeport-net/forgeport-skills",
+      "license": "MIT",
+      "category": "integration",
+      "keywords": ["lineage2", "l2j", "l2off", "forgeport"]
+    }
+  ]
+}
