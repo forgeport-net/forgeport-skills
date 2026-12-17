@@ -129,8 +129,7 @@ it in Admin (**Advanced → Danger zone → Regenerate token**).
 - Complete examples: https://docs.forgeport.net/docs/examples
 - Connector updates and checks: https://docs.forgeport.net/docs/versioning
 
-If something is not covered, check the docs or contact Forgeport through
-https://forgeport.net.
+If something is not covered, check the docs or write to contact@forgeport.net.
 
 ## License
 

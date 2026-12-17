@@ -11,8 +11,8 @@ Change one thing at a time, restart, re-check. Never print the token while
 debugging.
 
 If the symptom is not listed here, say so. Send the owner to
-https://docs.forgeport.net/docs or Forgeport support (contact options on
-https://forgeport.net). Do not guess.
+https://docs.forgeport.net/docs or Forgeport support at contact@forgeport.net.
+Do not guess.
 
 ## L2J
 

@@ -16,7 +16,7 @@ The official documentation at https://docs.forgeport.net/docs is the only
 source of truth. This skill summarizes it. Never invent Forgeport class names,
 methods, config keys, file names or Admin labels. If something is not covered
 here or in the docs, say so and send the owner to https://docs.forgeport.net/docs
-or to Forgeport support (contact options on https://forgeport.net).
+or to Forgeport support at contact@forgeport.net.
 
 ## Ground rules (always)
 
@@ -106,7 +106,8 @@ Docs: https://docs.forgeport.net/docs/platform/admin-console
 Follow the family reference fully:
 
 - L2J: [references/l2j.md](references/l2j.md): identify the fork, add the
-  two JARs, write `ForgeportIntegration.java` from the closest public example,
+  two JARs, write `ForgeportIntegration.java` from the bundled example for the
+  fork (references/examples/),
   wire startup / EnterWorld / shutdown, install `config/portal.properties`.
 - L2OFF: [references/l2off.md](references/l2off.md): choose the extender
   delivery path first, then fill in `portal.toml` (every line marked `CHECK`),

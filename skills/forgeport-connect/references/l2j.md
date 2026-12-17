@@ -90,18 +90,21 @@ owner the diff.
 
 ## 3. Write ForgeportIntegration.java from an example
 
-Public, complete examples (MIT licensed):
+Complete examples for connector core 2.5.0 are bundled with this skill, so you
+do not need network access. Read the one that matches the fork in full before
+writing anything:
 
-- aCis 409:
-  https://github.com/forgeport-net/forgeport-examples/blob/main/l2j/acis-409/ForgeportIntegration.java
-  (docs: https://docs.forgeport.net/docs/examples/acis-409)
-- Mobius CT_2.6 High Five:
-  https://github.com/forgeport-net/forgeport-examples/blob/main/l2j/mobius-ct26-highfive/ForgeportIntegration.java
-  (docs: https://docs.forgeport.net/docs/examples/mobius-ct26-highfive)
+- aCis 409 (Interlude): [examples/acis-409.md](examples/acis-409.md)
+- Mobius CT_2.6 High Five: [examples/mobius-ct26-highfive.md](examples/mobius-ct26-highfive.md)
 
-When the docs page and the GitHub file differ, follow the docs page. It is
-the more current one (for example, the docs version maps the character
-creation date).
+They are copies of https://docs.forgeport.net/docs/examples/acis-409 and
+https://docs.forgeport.net/docs/examples/mobius-ct26-highfive. If Admin offers
+a newer core than 2.5.0 and you have network access, check those pages for
+changes. The files in https://github.com/forgeport-net/forgeport-examples can
+lag behind; when they differ, follow the bundled copy or the docs page.
+
+Never invent connector API names. If you cannot read an example, stop and say
+so instead of writing the class from memory.
 
 Install target used by the examples:
 
